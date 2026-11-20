@@ -1296,6 +1296,12 @@ Transform:
     type: 3}
   m_PrefabInstance: {fileID: 183278649}
   m_PrefabAsset: {fileID: 0}
+--- !u!4 &188733339 stripped
+Transform:
+  m_CorrespondingSourceObject: {fileID: 1155832432867025403, guid: 4d70103ad5c024740bf8655ce5d5b0c5,
+    type: 3}
+  m_PrefabInstance: {fileID: 1946216984}
+  m_PrefabAsset: {fileID: 0}
 --- !u!1001 &190816066
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -2899,36 +2905,37 @@ MonoBehaviour:
   m_EditorHideFlags: 0
   m_Script: {fileID: 11500000, guid: 9e4c0b46aa90a2448a4767ed100b53de, type: 3}
   m_Name: 
-  m_EditorClassIdentifier: Assembly-CSharp::JUTPS.FX.JUFootstep
+  m_EditorClassIdentifier: 
   audioSource: {fileID: 0}
   FootstepAudioClips:
   - SurfaceTag: Untagged
+    AudioClips:
+    - {fileID: 8300000, guid: 0d022e4f5b405d742b4e7997c5992d6a, type: 3}
+    - {fileID: 8300000, guid: 715698226d8df724785ab9db90d2775f, type: 3}
+    - {fileID: 8300000, guid: 78e2ce3c64e256742a7439d674f2c5d7, type: 3}
+    - {fileID: 8300000, guid: 1f97e96c6a43950469f0841f3a2dd8eb, type: 3}
+    Effects:
+    - {fileID: 3764143262606855481, guid: 5ebbd9f656d9f5f449c7c3f8d47efb33, type: 3}
+  - SurfaceTag: Stone
+    AudioClips:
+    - {fileID: 8300000, guid: 552ef03bc34126f4a9664ffa15e18a3e, type: 3}
+    - {fileID: 8300000, guid: 9113d32e36fc0c747948b20eef11e3a9, type: 3}
+    - {fileID: 8300000, guid: 68bfc9eea80c1fa4f8b6c67c39b0d632, type: 3}
+    - {fileID: 8300000, guid: 4c809cb150ac6524fa03e1a56d188974, type: 3}
+    Effects: []
+  - SurfaceTag: Grass
+    AudioClips:
+    - {fileID: 8300000, guid: 7d6c4c413e2993648836914486367399, type: 3}
+    - {fileID: 8300000, guid: 156dd06212b561940a97770ff7eb657e, type: 3}
+    - {fileID: 8300000, guid: 196174c6690290c46b18708bc8352d1c, type: 3}
+    - {fileID: 8300000, guid: 9b7426b90bc845a42b6aa7130b6b0834, type: 3}
+    Effects: []
+  - SurfaceTag: Tiles
     AudioClips:
     - {fileID: 8300000, guid: d4ca11b41b110a5408e14d099b2bcba7, type: 3}
     - {fileID: 8300000, guid: 54447728ce511874d859593d5d94e697, type: 3}
     - {fileID: 8300000, guid: ad91f6dd1877ac24eaa9f10474597ced, type: 3}
     - {fileID: 8300000, guid: 26f502cf42482a44996df100ebd487b4, type: 3}
-    Effects: []
-  - SurfaceTag: Stone
-    AudioClips:
-    - {fileID: 0}
-    - {fileID: 0}
-    - {fileID: 0}
-    - {fileID: 0}
-    Effects: []
-  - SurfaceTag: Grass
-    AudioClips:
-    - {fileID: 0}
-    - {fileID: 0}
-    - {fileID: 0}
-    - {fileID: 0}
-    Effects: []
-  - SurfaceTag: Tiles
-    AudioClips:
-    - {fileID: 0}
-    - {fileID: 0}
-    - {fileID: 0}
-    - {fileID: 0}
     Effects: []
   InvertX: 0
   MinTimeToPlayAudio: 0.3
@@ -6115,36 +6122,37 @@ MonoBehaviour:
   m_EditorHideFlags: 0
   m_Script: {fileID: 11500000, guid: 9e4c0b46aa90a2448a4767ed100b53de, type: 3}
   m_Name: 
-  m_EditorClassIdentifier: Assembly-CSharp::JUTPS.FX.JUFootstep
+  m_EditorClassIdentifier: 
   audioSource: {fileID: 0}
   FootstepAudioClips:
   - SurfaceTag: Untagged
+    AudioClips:
+    - {fileID: 8300000, guid: 0d022e4f5b405d742b4e7997c5992d6a, type: 3}
+    - {fileID: 8300000, guid: 715698226d8df724785ab9db90d2775f, type: 3}
+    - {fileID: 8300000, guid: 78e2ce3c64e256742a7439d674f2c5d7, type: 3}
+    - {fileID: 8300000, guid: 1f97e96c6a43950469f0841f3a2dd8eb, type: 3}
+    Effects:
+    - {fileID: 3764143262606855481, guid: 5ebbd9f656d9f5f449c7c3f8d47efb33, type: 3}
+  - SurfaceTag: Stone
+    AudioClips:
+    - {fileID: 8300000, guid: 552ef03bc34126f4a9664ffa15e18a3e, type: 3}
+    - {fileID: 8300000, guid: 9113d32e36fc0c747948b20eef11e3a9, type: 3}
+    - {fileID: 8300000, guid: 68bfc9eea80c1fa4f8b6c67c39b0d632, type: 3}
+    - {fileID: 8300000, guid: 4c809cb150ac6524fa03e1a56d188974, type: 3}
+    Effects: []
+  - SurfaceTag: Grass
+    AudioClips:
+    - {fileID: 8300000, guid: 7d6c4c413e2993648836914486367399, type: 3}
+    - {fileID: 8300000, guid: 156dd06212b561940a97770ff7eb657e, type: 3}
+    - {fileID: 8300000, guid: 196174c6690290c46b18708bc8352d1c, type: 3}
+    - {fileID: 8300000, guid: 9b7426b90bc845a42b6aa7130b6b0834, type: 3}
+    Effects: []
+  - SurfaceTag: Tiles
     AudioClips:
     - {fileID: 8300000, guid: d4ca11b41b110a5408e14d099b2bcba7, type: 3}
     - {fileID: 8300000, guid: 54447728ce511874d859593d5d94e697, type: 3}
     - {fileID: 8300000, guid: ad91f6dd1877ac24eaa9f10474597ced, type: 3}
     - {fileID: 8300000, guid: 26f502cf42482a44996df100ebd487b4, type: 3}
-    Effects: []
-  - SurfaceTag: Stone
-    AudioClips:
-    - {fileID: 0}
-    - {fileID: 0}
-    - {fileID: 0}
-    - {fileID: 0}
-    Effects: []
-  - SurfaceTag: Grass
-    AudioClips:
-    - {fileID: 0}
-    - {fileID: 0}
-    - {fileID: 0}
-    - {fileID: 0}
-    Effects: []
-  - SurfaceTag: Tiles
-    AudioClips:
-    - {fileID: 0}
-    - {fileID: 0}
-    - {fileID: 0}
-    - {fileID: 0}
     Effects: []
   InvertX: 0
   MinTimeToPlayAudio: 0.3
@@ -7891,6 +7899,12 @@ Transform:
   m_CorrespondingSourceObject: {fileID: 6078949342818704903, guid: b11f799353c606a408a3ab77b46fa3e6,
     type: 3}
   m_PrefabInstance: {fileID: 1908994078}
+  m_PrefabAsset: {fileID: 0}
+--- !u!4 &864436302 stripped
+Transform:
+  m_CorrespondingSourceObject: {fileID: 1155832432867025403, guid: 4d70103ad5c024740bf8655ce5d5b0c5,
+    type: 3}
+  m_PrefabInstance: {fileID: 4984073985101703977}
   m_PrefabAsset: {fileID: 0}
 --- !u!1 &868217505
 GameObject:
@@ -10544,6 +10558,12 @@ PrefabInstance:
     m_AddedGameObjects: []
     m_AddedComponents: []
   m_SourcePrefab: {fileID: 100100000, guid: 01091fa4773b22b48af57ecbc002de51, type: 3}
+--- !u!4 &1191613142 stripped
+Transform:
+  m_CorrespondingSourceObject: {fileID: 1155832432867025329, guid: 4d70103ad5c024740bf8655ce5d5b0c5,
+    type: 3}
+  m_PrefabInstance: {fileID: 4984073985101703977}
+  m_PrefabAsset: {fileID: 0}
 --- !u!1001 &1200741777
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -12497,6 +12517,12 @@ PrefabInstance:
     m_AddedGameObjects: []
     m_AddedComponents: []
   m_SourcePrefab: {fileID: 100100000, guid: 01091fa4773b22b48af57ecbc002de51, type: 3}
+--- !u!4 &1535387574 stripped
+Transform:
+  m_CorrespondingSourceObject: {fileID: 1155832432867025329, guid: 4d70103ad5c024740bf8655ce5d5b0c5,
+    type: 3}
+  m_PrefabInstance: {fileID: 1946216984}
+  m_PrefabAsset: {fileID: 0}
 --- !u!1 &1537581192 stripped
 GameObject:
   m_CorrespondingSourceObject: {fileID: 100014, guid: e03a17ba0b120154589c0027a8b27180,
@@ -14211,10 +14237,30 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 0}
     m_Modifications:
+    - target: {fileID: 627643436472033840, guid: 90c3babfaa3aced468eb34c3c2fbd896,
+        type: 3}
+      propertyPath: m_Layer
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 627643436472033840, guid: 90c3babfaa3aced468eb34c3c2fbd896,
+        type: 3}
+      propertyPath: m_TagString
+      value: Tiles
+      objectReference: {fileID: 0}
     - target: {fileID: 1087043749422935315, guid: 90c3babfaa3aced468eb34c3c2fbd896,
         type: 3}
       propertyPath: m_Name
       value: Environment
+      objectReference: {fileID: 0}
+    - target: {fileID: 2327057856145260965, guid: 90c3babfaa3aced468eb34c3c2fbd896,
+        type: 3}
+      propertyPath: m_Layer
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 2327057856145260965, guid: 90c3babfaa3aced468eb34c3c2fbd896,
+        type: 3}
+      propertyPath: m_TagString
+      value: Grass
       objectReference: {fileID: 0}
     - target: {fileID: 2991979152632655783, guid: 90c3babfaa3aced468eb34c3c2fbd896,
         type: 3}
@@ -14270,6 +14316,46 @@ PrefabInstance:
         type: 3}
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 5425420555621282022, guid: 90c3babfaa3aced468eb34c3c2fbd896,
+        type: 3}
+      propertyPath: m_Layer
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 5425420555621282022, guid: 90c3babfaa3aced468eb34c3c2fbd896,
+        type: 3}
+      propertyPath: m_TagString
+      value: Tiles
+      objectReference: {fileID: 0}
+    - target: {fileID: 6124937858283085838, guid: 90c3babfaa3aced468eb34c3c2fbd896,
+        type: 3}
+      propertyPath: m_Layer
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 6124937858283085838, guid: 90c3babfaa3aced468eb34c3c2fbd896,
+        type: 3}
+      propertyPath: m_TagString
+      value: Tiles
+      objectReference: {fileID: 0}
+    - target: {fileID: 7989281259583223191, guid: 90c3babfaa3aced468eb34c3c2fbd896,
+        type: 3}
+      propertyPath: m_Layer
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 7989281259583223191, guid: 90c3babfaa3aced468eb34c3c2fbd896,
+        type: 3}
+      propertyPath: m_TagString
+      value: Tiles
+      objectReference: {fileID: 0}
+    - target: {fileID: 8414259420680292003, guid: 90c3babfaa3aced468eb34c3c2fbd896,
+        type: 3}
+      propertyPath: m_Layer
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 8414259420680292003, guid: 90c3babfaa3aced468eb34c3c2fbd896,
+        type: 3}
+      propertyPath: m_TagString
+      value: Tiles
       objectReference: {fileID: 0}
     - target: {fileID: 8484419243224246617, guid: 90c3babfaa3aced468eb34c3c2fbd896,
         type: 3}
@@ -15943,6 +16029,112 @@ PrefabInstance:
       propertyPath: RagdollWhenDie
       value: 1
       objectReference: {fileID: 0}
+    - target: {fileID: 7363076743966479653, guid: 4d70103ad5c024740bf8655ce5d5b0c5,
+        type: 3}
+      propertyPath: LeftFoot
+      value: 
+      objectReference: {fileID: 1535387574}
+    - target: {fileID: 7363076743966479653, guid: 4d70103ad5c024740bf8655ce5d5b0c5,
+        type: 3}
+      propertyPath: RightFoot
+      value: 
+      objectReference: {fileID: 188733339}
+    - target: {fileID: 7363076743966479653, guid: 4d70103ad5c024740bf8655ce5d5b0c5,
+        type: 3}
+      propertyPath: m_EditorClassIdentifier
+      value: 
+      objectReference: {fileID: 0}
+    - target: {fileID: 7363076743966479653, guid: 4d70103ad5c024740bf8655ce5d5b0c5,
+        type: 3}
+      propertyPath: FootstepAudioClips.Array.data[0].Effects.Array.size
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 7363076743966479653, guid: 4d70103ad5c024740bf8655ce5d5b0c5,
+        type: 3}
+      propertyPath: 'FootstepAudioClips.Array.data[0].Effects.Array.data[0]'
+      value: 
+      objectReference: {fileID: 3764143262606855481, guid: 5ebbd9f656d9f5f449c7c3f8d47efb33,
+        type: 3}
+    - target: {fileID: 7363076743966479653, guid: 4d70103ad5c024740bf8655ce5d5b0c5,
+        type: 3}
+      propertyPath: 'FootstepAudioClips.Array.data[0].AudioClips.Array.data[0]'
+      value: 
+      objectReference: {fileID: 8300000, guid: 0d022e4f5b405d742b4e7997c5992d6a, type: 3}
+    - target: {fileID: 7363076743966479653, guid: 4d70103ad5c024740bf8655ce5d5b0c5,
+        type: 3}
+      propertyPath: 'FootstepAudioClips.Array.data[0].AudioClips.Array.data[1]'
+      value: 
+      objectReference: {fileID: 8300000, guid: 715698226d8df724785ab9db90d2775f, type: 3}
+    - target: {fileID: 7363076743966479653, guid: 4d70103ad5c024740bf8655ce5d5b0c5,
+        type: 3}
+      propertyPath: 'FootstepAudioClips.Array.data[0].AudioClips.Array.data[2]'
+      value: 
+      objectReference: {fileID: 8300000, guid: 78e2ce3c64e256742a7439d674f2c5d7, type: 3}
+    - target: {fileID: 7363076743966479653, guid: 4d70103ad5c024740bf8655ce5d5b0c5,
+        type: 3}
+      propertyPath: 'FootstepAudioClips.Array.data[0].AudioClips.Array.data[3]'
+      value: 
+      objectReference: {fileID: 8300000, guid: 1f97e96c6a43950469f0841f3a2dd8eb, type: 3}
+    - target: {fileID: 7363076743966479653, guid: 4d70103ad5c024740bf8655ce5d5b0c5,
+        type: 3}
+      propertyPath: 'FootstepAudioClips.Array.data[1].AudioClips.Array.data[0]'
+      value: 
+      objectReference: {fileID: 8300000, guid: 552ef03bc34126f4a9664ffa15e18a3e, type: 3}
+    - target: {fileID: 7363076743966479653, guid: 4d70103ad5c024740bf8655ce5d5b0c5,
+        type: 3}
+      propertyPath: 'FootstepAudioClips.Array.data[1].AudioClips.Array.data[1]'
+      value: 
+      objectReference: {fileID: 8300000, guid: 9113d32e36fc0c747948b20eef11e3a9, type: 3}
+    - target: {fileID: 7363076743966479653, guid: 4d70103ad5c024740bf8655ce5d5b0c5,
+        type: 3}
+      propertyPath: 'FootstepAudioClips.Array.data[1].AudioClips.Array.data[2]'
+      value: 
+      objectReference: {fileID: 8300000, guid: 68bfc9eea80c1fa4f8b6c67c39b0d632, type: 3}
+    - target: {fileID: 7363076743966479653, guid: 4d70103ad5c024740bf8655ce5d5b0c5,
+        type: 3}
+      propertyPath: 'FootstepAudioClips.Array.data[1].AudioClips.Array.data[3]'
+      value: 
+      objectReference: {fileID: 8300000, guid: 4c809cb150ac6524fa03e1a56d188974, type: 3}
+    - target: {fileID: 7363076743966479653, guid: 4d70103ad5c024740bf8655ce5d5b0c5,
+        type: 3}
+      propertyPath: 'FootstepAudioClips.Array.data[2].AudioClips.Array.data[0]'
+      value: 
+      objectReference: {fileID: 8300000, guid: 7d6c4c413e2993648836914486367399, type: 3}
+    - target: {fileID: 7363076743966479653, guid: 4d70103ad5c024740bf8655ce5d5b0c5,
+        type: 3}
+      propertyPath: 'FootstepAudioClips.Array.data[2].AudioClips.Array.data[1]'
+      value: 
+      objectReference: {fileID: 8300000, guid: 156dd06212b561940a97770ff7eb657e, type: 3}
+    - target: {fileID: 7363076743966479653, guid: 4d70103ad5c024740bf8655ce5d5b0c5,
+        type: 3}
+      propertyPath: 'FootstepAudioClips.Array.data[2].AudioClips.Array.data[2]'
+      value: 
+      objectReference: {fileID: 8300000, guid: 196174c6690290c46b18708bc8352d1c, type: 3}
+    - target: {fileID: 7363076743966479653, guid: 4d70103ad5c024740bf8655ce5d5b0c5,
+        type: 3}
+      propertyPath: 'FootstepAudioClips.Array.data[2].AudioClips.Array.data[3]'
+      value: 
+      objectReference: {fileID: 8300000, guid: 9b7426b90bc845a42b6aa7130b6b0834, type: 3}
+    - target: {fileID: 7363076743966479653, guid: 4d70103ad5c024740bf8655ce5d5b0c5,
+        type: 3}
+      propertyPath: 'FootstepAudioClips.Array.data[3].AudioClips.Array.data[0]'
+      value: 
+      objectReference: {fileID: 8300000, guid: d4ca11b41b110a5408e14d099b2bcba7, type: 3}
+    - target: {fileID: 7363076743966479653, guid: 4d70103ad5c024740bf8655ce5d5b0c5,
+        type: 3}
+      propertyPath: 'FootstepAudioClips.Array.data[3].AudioClips.Array.data[1]'
+      value: 
+      objectReference: {fileID: 8300000, guid: 54447728ce511874d859593d5d94e697, type: 3}
+    - target: {fileID: 7363076743966479653, guid: 4d70103ad5c024740bf8655ce5d5b0c5,
+        type: 3}
+      propertyPath: 'FootstepAudioClips.Array.data[3].AudioClips.Array.data[2]'
+      value: 
+      objectReference: {fileID: 8300000, guid: ad91f6dd1877ac24eaa9f10474597ced, type: 3}
+    - target: {fileID: 7363076743966479653, guid: 4d70103ad5c024740bf8655ce5d5b0c5,
+        type: 3}
+      propertyPath: 'FootstepAudioClips.Array.data[3].AudioClips.Array.data[3]'
+      value: 
+      objectReference: {fileID: 8300000, guid: 26f502cf42482a44996df100ebd487b4, type: 3}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
@@ -18366,6 +18558,112 @@ PrefabInstance:
       propertyPath: RagdollWhenDie
       value: 1
       objectReference: {fileID: 0}
+    - target: {fileID: 7363076743966479653, guid: 4d70103ad5c024740bf8655ce5d5b0c5,
+        type: 3}
+      propertyPath: LeftFoot
+      value: 
+      objectReference: {fileID: 1191613142}
+    - target: {fileID: 7363076743966479653, guid: 4d70103ad5c024740bf8655ce5d5b0c5,
+        type: 3}
+      propertyPath: RightFoot
+      value: 
+      objectReference: {fileID: 864436302}
+    - target: {fileID: 7363076743966479653, guid: 4d70103ad5c024740bf8655ce5d5b0c5,
+        type: 3}
+      propertyPath: m_EditorClassIdentifier
+      value: 
+      objectReference: {fileID: 0}
+    - target: {fileID: 7363076743966479653, guid: 4d70103ad5c024740bf8655ce5d5b0c5,
+        type: 3}
+      propertyPath: FootstepAudioClips.Array.data[0].Effects.Array.size
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 7363076743966479653, guid: 4d70103ad5c024740bf8655ce5d5b0c5,
+        type: 3}
+      propertyPath: 'FootstepAudioClips.Array.data[0].Effects.Array.data[0]'
+      value: 
+      objectReference: {fileID: 3764143262606855481, guid: 5ebbd9f656d9f5f449c7c3f8d47efb33,
+        type: 3}
+    - target: {fileID: 7363076743966479653, guid: 4d70103ad5c024740bf8655ce5d5b0c5,
+        type: 3}
+      propertyPath: 'FootstepAudioClips.Array.data[0].AudioClips.Array.data[0]'
+      value: 
+      objectReference: {fileID: 8300000, guid: 0d022e4f5b405d742b4e7997c5992d6a, type: 3}
+    - target: {fileID: 7363076743966479653, guid: 4d70103ad5c024740bf8655ce5d5b0c5,
+        type: 3}
+      propertyPath: 'FootstepAudioClips.Array.data[0].AudioClips.Array.data[1]'
+      value: 
+      objectReference: {fileID: 8300000, guid: 715698226d8df724785ab9db90d2775f, type: 3}
+    - target: {fileID: 7363076743966479653, guid: 4d70103ad5c024740bf8655ce5d5b0c5,
+        type: 3}
+      propertyPath: 'FootstepAudioClips.Array.data[0].AudioClips.Array.data[2]'
+      value: 
+      objectReference: {fileID: 8300000, guid: 78e2ce3c64e256742a7439d674f2c5d7, type: 3}
+    - target: {fileID: 7363076743966479653, guid: 4d70103ad5c024740bf8655ce5d5b0c5,
+        type: 3}
+      propertyPath: 'FootstepAudioClips.Array.data[0].AudioClips.Array.data[3]'
+      value: 
+      objectReference: {fileID: 8300000, guid: 1f97e96c6a43950469f0841f3a2dd8eb, type: 3}
+    - target: {fileID: 7363076743966479653, guid: 4d70103ad5c024740bf8655ce5d5b0c5,
+        type: 3}
+      propertyPath: 'FootstepAudioClips.Array.data[1].AudioClips.Array.data[0]'
+      value: 
+      objectReference: {fileID: 8300000, guid: 552ef03bc34126f4a9664ffa15e18a3e, type: 3}
+    - target: {fileID: 7363076743966479653, guid: 4d70103ad5c024740bf8655ce5d5b0c5,
+        type: 3}
+      propertyPath: 'FootstepAudioClips.Array.data[1].AudioClips.Array.data[1]'
+      value: 
+      objectReference: {fileID: 8300000, guid: 9113d32e36fc0c747948b20eef11e3a9, type: 3}
+    - target: {fileID: 7363076743966479653, guid: 4d70103ad5c024740bf8655ce5d5b0c5,
+        type: 3}
+      propertyPath: 'FootstepAudioClips.Array.data[1].AudioClips.Array.data[2]'
+      value: 
+      objectReference: {fileID: 8300000, guid: 68bfc9eea80c1fa4f8b6c67c39b0d632, type: 3}
+    - target: {fileID: 7363076743966479653, guid: 4d70103ad5c024740bf8655ce5d5b0c5,
+        type: 3}
+      propertyPath: 'FootstepAudioClips.Array.data[1].AudioClips.Array.data[3]'
+      value: 
+      objectReference: {fileID: 8300000, guid: 4c809cb150ac6524fa03e1a56d188974, type: 3}
+    - target: {fileID: 7363076743966479653, guid: 4d70103ad5c024740bf8655ce5d5b0c5,
+        type: 3}
+      propertyPath: 'FootstepAudioClips.Array.data[2].AudioClips.Array.data[0]'
+      value: 
+      objectReference: {fileID: 8300000, guid: 7d6c4c413e2993648836914486367399, type: 3}
+    - target: {fileID: 7363076743966479653, guid: 4d70103ad5c024740bf8655ce5d5b0c5,
+        type: 3}
+      propertyPath: 'FootstepAudioClips.Array.data[2].AudioClips.Array.data[1]'
+      value: 
+      objectReference: {fileID: 8300000, guid: 156dd06212b561940a97770ff7eb657e, type: 3}
+    - target: {fileID: 7363076743966479653, guid: 4d70103ad5c024740bf8655ce5d5b0c5,
+        type: 3}
+      propertyPath: 'FootstepAudioClips.Array.data[2].AudioClips.Array.data[2]'
+      value: 
+      objectReference: {fileID: 8300000, guid: 196174c6690290c46b18708bc8352d1c, type: 3}
+    - target: {fileID: 7363076743966479653, guid: 4d70103ad5c024740bf8655ce5d5b0c5,
+        type: 3}
+      propertyPath: 'FootstepAudioClips.Array.data[2].AudioClips.Array.data[3]'
+      value: 
+      objectReference: {fileID: 8300000, guid: 9b7426b90bc845a42b6aa7130b6b0834, type: 3}
+    - target: {fileID: 7363076743966479653, guid: 4d70103ad5c024740bf8655ce5d5b0c5,
+        type: 3}
+      propertyPath: 'FootstepAudioClips.Array.data[3].AudioClips.Array.data[0]'
+      value: 
+      objectReference: {fileID: 8300000, guid: d4ca11b41b110a5408e14d099b2bcba7, type: 3}
+    - target: {fileID: 7363076743966479653, guid: 4d70103ad5c024740bf8655ce5d5b0c5,
+        type: 3}
+      propertyPath: 'FootstepAudioClips.Array.data[3].AudioClips.Array.data[1]'
+      value: 
+      objectReference: {fileID: 8300000, guid: 54447728ce511874d859593d5d94e697, type: 3}
+    - target: {fileID: 7363076743966479653, guid: 4d70103ad5c024740bf8655ce5d5b0c5,
+        type: 3}
+      propertyPath: 'FootstepAudioClips.Array.data[3].AudioClips.Array.data[2]'
+      value: 
+      objectReference: {fileID: 8300000, guid: ad91f6dd1877ac24eaa9f10474597ced, type: 3}
+    - target: {fileID: 7363076743966479653, guid: 4d70103ad5c024740bf8655ce5d5b0c5,
+        type: 3}
+      propertyPath: 'FootstepAudioClips.Array.data[3].AudioClips.Array.data[3]'
+      value: 
+      objectReference: {fileID: 8300000, guid: 26f502cf42482a44996df100ebd487b4, type: 3}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
