@@ -982,11 +982,11 @@ MonoBehaviour:
   TargetTags:
   - Player
   FieldOfView:
-    Radious: 12
+    Radious: 374
     Angle: 280
   SensorLayerMask:
     serializedVersion: 2
-    m_Bits: 68353
+    m_Bits: 512
   StartRunningAtDistance: 1
   AttackAtDistance: 1.2
   AimUpOffset: 1
