@@ -41,6 +41,28 @@ public class ZombieSpawnerScript : MonoBehaviour
         StartRound(currentRound);
     }
 
+    public void TriggerStormReset()
+    {
+        StartCoroutine(StormResetRoutine());
+    }
+
+    private IEnumerator StormResetRoutine()
+    {
+        isPaused = true;
+        if (activeRoutine != null) StopCoroutine(activeRoutine);
+
+        // Clear old zombies so maxActiveZombies doesn't stay full
+        activeZombies.RemoveAll(z => z == null);
+        foreach (GameObject z in activeZombies) Destroy(z);
+        activeZombies.Clear();
+
+        yield return new WaitForSeconds(pauseDuration);
+
+        isPaused = false;
+        currentRound++;
+        StartRound(currentRound);
+    }
+
     public void StartRound(int roundNumber)
     {
         if (isPaused) return;
@@ -107,4 +129,6 @@ public class ZombieSpawnerScript : MonoBehaviour
         Gizmos.color = Color.green;
         Gizmos.DrawWireCube(transform.position, new Vector3(width, 1f, depth));
     }
+
+
 }
